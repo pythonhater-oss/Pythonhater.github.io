@@ -1,0 +1,587 @@
+@import url("https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap");
+
+:root {
+  --default-font: "Source Sans 3", Arial, sans-serif;
+  --heading-font: "Lora", Georgia, serif;
+  --nav-font: "Source Sans 3", Arial, sans-serif;
+
+  --accent-color: #0f766e;
+  --default-color: #1e293b;
+  --heading-color: #0f172a;
+}
+
+body {
+  font-family: var(--default-font);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--heading-font);
+  color: var(--heading-color);
+  line-height: 1.25;
+}
+h1 { font-size: 2.75rem; font-weight: 700; letter-spacing: -0.5px; }
+h2 { font-size: 2.1rem;  font-weight: 700; letter-spacing: -0.3px; }
+h3 { font-size: 1.6rem;  font-weight: 600; color: var(--accent-color); }
+h4 { font-size: 1.3rem;  font-weight: 600; }
+h5 { font-size: 1.1rem;  font-weight: 500; font-style: italic; }
+h6 { font-size: 1rem;    font-weight: 500; letter-spacing: 0.5px; }
+
+.section-title h2 {
+  font-size: 2.3rem;
+  letter-spacing: 1px;
+}
+
+p {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  letter-spacing: 0.01em;
+  color: var(--default-color);
+}
+
+main p a,
+main li a,
+footer .credits a {
+  color: #0f766e;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 2px solid rgba(15, 118, 110, 0.35);
+  transition: color 0.2s, background-color 0.2s, border-color 0.2s;
+}
+main p a:hover,
+main li a:hover,
+footer .credits a:hover {
+  color: #0b4f4a;
+  background-color: #ccfbf1;
+  border-bottom-color: currentColor;
+}
+main p a:visited,
+main li a:visited,
+footer .credits a:visited {
+  color: #5b21b6;
+}
+
+/* 3a. Mygtukai ir pseudo-klasės */
+.contact .php-email-form button[type="submit"] {
+  background-color: #0f766e;
+  color: #ffffff;
+  border: 2px solid #0f766e;
+  border-radius: 8px;
+  padding: 12px 36px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 10px rgba(15, 118, 110, 0.3);
+  transition: all 0.2s ease;
+}
+.contact .php-email-form button[type="submit"]:hover {
+  background-color: #ffffff;
+  color: #0f766e;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(15, 118, 110, 0.35);
+}
+.contact .php-email-form button[type="submit"]:active {
+  background-color: #0b5c55;
+  color: #ffffff;
+  transform: translateY(0);
+  box-shadow: inset 0 3px 6px rgba(0, 0, 0, 0.3);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 2px;
+}
+
+#about,
+#resume,
+#portfolio {
+  padding: 90px 0;
+}
+#resume .resume-title {
+  margin: 10px 0 28px;
+}
+#resume .resume-item {
+  margin-bottom: 24px;
+}
+#portfolio .isotope-container {
+  margin-top: 10px;
+}
+
+#about .content {
+  padding: 32px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+#about img {
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.15);
+}
+
+#resume .resume-item {
+  padding: 20px 24px;
+  background: #f8fafc;
+  border-radius: 0 12px 12px 0;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+}
+
+#portfolio .portfolio-item img {
+  border: 3px solid #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.2);
+}
+#portfolio .portfolio-item .portfolio-info {
+  border-radius: 12px;
+}
+
+.contact .info-item,
+.contact .php-email-form {
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+}
+
+.header {
+  background-color: #0f2a3d;
+  border-right: 4px solid #0f766e;
+  box-shadow: 4px 0 18px rgba(0, 0, 0, 0.25);
+}
+.navmenu a,
+.navmenu a:focus {
+  color: #cbd5e1;
+}
+.navmenu a:hover,
+.navmenu a.active {
+  color: #ffffff;
+  background-color: #0f766e;
+}
+
+/* (B) Progreso juostos */
+.skills .progress .progress-bar-wrap {
+  height: 14px;
+  background-color: #e2e8f0;
+  border-radius: 999px;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+.skills .progress .progress-bar {
+  height: 14px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #0f766e, #14b8a6);
+}
+
+/* ============================================================
+   PAPILDOMA UŽDUOTIS
+   ============================================================ */
+
+/* 1a. Sąrašai su pseudo-elementais */
+
+#services ul,
+#services ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#services ul > li {
+  position: relative;
+  margin-bottom: 8px;
+  padding: 10px 14px 10px 44px;
+  background: #f1f5f9;
+  border-radius: 10px;
+}
+#services ul > li::before {
+  content: "";
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  width: 12px;
+  height: 12px;
+  margin-top: -6px;
+  background: #0f766e;
+  border-radius: 3px;
+  transform: rotate(45deg);
+}
+
+#services ol {
+  counter-reset: etapas;
+}
+#services ol > li {
+  counter-increment: etapas;
+  position: relative;
+  margin-bottom: 8px;
+  padding: 10px 14px 10px 56px;
+  background: #f1f5f9;
+  border-radius: 10px;
+}
+#services ol > li::before {
+  content: counter(etapas);
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+  text-align: center;
+  font-weight: 700;
+  color: #ffffff;
+  background: #0f766e;
+  border-radius: 50%;
+}
+
+#services ul ul {
+  margin-top: 10px;
+}
+#services ul ul > li {
+  margin-bottom: 4px;
+  padding: 6px 12px 6px 32px;
+  font-size: 0.95rem;
+  color: #475569;
+  background: transparent;
+  border-left: 3px dashed #0f766e;
+  border-radius: 0;
+}
+#services ul ul > li::before {
+  left: 12px;
+  width: 8px;
+  height: 8px;
+  margin-top: -4px;
+  background: transparent;
+  border: 2px solid #0f766e;
+  border-radius: 50%;
+  transform: none;
+}
+
+#services .table-responsive {
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+}
+#services .table {
+  --bs-table-hover-bg: #ccfbf1;
+  --bs-table-hover-color: #0f172a;
+  margin-bottom: 0;
+}
+#services .table th,
+#services .table td {
+  padding: 14px 18px;
+  text-align: center;
+  vertical-align: middle;
+}
+#services .table thead th {
+  background-color: #0f766e;
+  color: #ffffff;
+  border-color: #0f766e;
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  box-shadow: none;
+}
+#services .table tbody tr:nth-child(even) td {
+  background-color: #f1f5f9;
+}
+@media (min-width: 1200px) {
+  .header {
+    min-width: 0;         
+    width: 86px;
+    padding: 0 15px;
+    overflow: visible;
+  }
+
+  .navmenu ul {
+    width: 56px;          
+  }
+
+  .navmenu a:hover,
+  .navmenu li:hover > a {
+    width: 150px;
+    max-width: 150px;
+  }
+
+  .header ~ main {
+    margin-left: 100px;
+  }
+
+  .header ~ main .hero {
+    margin-left: -100px;
+    width: 100vw;
+  }
+}
+/* ============================================================
+   LD10: Kompetencijų pažangos modulis
+   ============================================================ */
+
+#kompetencijos .kp-module {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+/* XP, lygis, rangas (Grid) */
+.kp-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.kp-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
+  border-radius: 14px;
+}
+.kp-info > i {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  font-size: 1.5rem;
+  background: rgba(255, 255, 255, 0.75);
+  border-radius: 12px;
+}
+.kp-label {
+  display: block;
+  font-size: 0.9rem;
+  color: #475569;
+}
+.kp-value {
+  display: block;
+  font-family: var(--heading-font);
+  font-size: 1.5rem;
+  line-height: 1.2;
+  color: #0f172a;
+}
+.kp-info--xp    { background: #e0f2fe; }
+.kp-info--xp > i    { color: #0369a1; }
+.kp-info--level { background: #ede9fe; }
+.kp-info--level > i { color: #6d28d9; }
+.kp-info--rank  { background: #dcfce7; }
+.kp-info--rank > i  { color: #166534; }
+
+/* XP progreso juosta */
+.kp-progress-head {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #0f172a;
+}
+.kp-bar {
+  height: 24px;
+  background: #e2e8f0;
+  border-radius: 999px;
+  overflow: hidden;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.15);
+}
+.kp-bar-fill {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  width: 33%;
+  height: 100%;
+  padding-right: 10px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #ffffff;
+  background: linear-gradient(90deg, #115e59, #0f766e);
+  border-radius: 999px;
+}
+
+/* Statistika (Flexbox) */
+.kp-stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 12px 24px;
+  padding: 14px 0;
+  border-top: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
+}
+.kp-stat {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #334155;
+}
+.kp-stat i {
+  font-size: 1.2rem;
+  color: #0f766e;
+}
+.kp-stat strong {
+  color: #0f172a;
+}
+
+/* Įgūdžių lenta (Grid) */
+.kp-board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+.kp-column {
+  padding: 16px;
+  min-height: 160px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-top-width: 4px;
+  border-radius: 16px;
+}
+.kp-column-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 14px;
+  font-size: 1.15rem;
+}
+.kp-column--planned  { border-top-color: #f59e0b; }
+.kp-column--planned .kp-column-title  { color: #92400e; }
+.kp-column--learning { border-top-color: #3b82f6; }
+.kp-column--learning .kp-column-title { color: #1d4ed8; }
+.kp-column--done     { border-top-color: #22c55e; }
+.kp-column--done .kp-column-title     { color: #166534; }
+
+.kp-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Įgūdžių kortelės */
+.kp-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.07);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.kp-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(15, 23, 42, 0.12);
+}
+.kp-card-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  font-size: 1.2rem;
+  color: #0f766e;
+  background: #ccfbf1;
+  border-radius: 10px;
+}
+.kp-card h4 {
+  margin: 0 0 8px;
+  font-size: 1.05rem;
+  color: #0f172a;
+}
+.kp-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.kp-badge {
+  padding: 2px 10px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  border-radius: 999px;
+}
+.kp-badge--planned  { color: #92400e; background: #fef3c7; }
+.kp-badge--learning { color: #1d4ed8; background: #dbeafe; }
+.kp-badge--done     { color: #166534; background: #dcfce7; }
+.kp-badge--xp       { color: #334155; background: #e2e8f0; }
+
+@media (max-width: 991px) {
+  .kp-summary,
+  .kp-board {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============================================================
+   LD10 papildoma: animuotas Paslaugų fonas
+   ============================================================ */
+#services {
+  background: linear-gradient(120deg, #ccfbf1, #dbeafe, #fef3c7, #ccfbf1);
+  background-size: 300% 300%;
+  animation: gradient-shift 12s ease infinite;
+}
+@keyframes gradient-shift {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ============================================================
+   LD10 papildoma: animuotos CSS figūros skiltyje „Apie"
+   ============================================================ */
+#about {
+  position: relative;
+  overflow: hidden;
+}
+#about .container {
+  position: relative;
+  z-index: 1;
+}
+.about-shapes {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+.shape {
+  position: absolute;
+  display: block;
+}
+.shape-circle {
+  top: 10px;
+  right: 6%;
+  width: 70px;
+  height: 70px;
+  background: rgba(15, 118, 110, 0.2);
+  border-radius: 50%;
+  animation: shape-float 6s ease-in-out infinite;
+}
+.shape-triangle {
+  bottom: 10px;
+  right: 14%;
+  width: 0;
+  height: 0;
+  border-left: 40px solid transparent;
+  border-right: 40px solid transparent;
+  border-bottom: 70px solid rgba(15, 118, 110, 0.3);
+  animation: shape-spin 10s linear infinite;
+}
+.shape-square {
+  bottom: 20px;
+  left: 20%;
+  width: 50px;
+  height: 50px;
+  border: 4px solid rgba(15, 118, 110, 0.35);
+  border-radius: 10px;
+  animation: shape-pulse 4s ease-in-out infinite;
+}
+@keyframes shape-float {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-24px, 12px); }
+}
+@keyframes shape-spin {
+  to { transform: rotate(360deg); }
+}
+@keyframes shape-pulse {
+  0%, 100% { transform: scale(1); }
+  50%      { transform: scale(1.4); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #services,
+  .shape {
+    animation: none;
+  }
+}
